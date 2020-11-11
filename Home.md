@@ -16,12 +16,12 @@
 
 2. Segundo Escenario:
 
- + Fuente de estimulo: El usuario final
- + Estimulo: Agregar una canción a la lista de reproducción.
- + Medio Ambiente: Bajo condiciones normales de ejecución.
- + Artefacto: Componente de Sala.
- + Respuesta: El comportamiento realizado sin efectos secundarios.
- + Medida de respuesta: El recurso se agrega a la lista de reproducción si ya se está reproduciendo algo, si no se reproduce.
+ + **Fuente de estimulo**: El usuario final
+ + **Estimulo**: Agregar una canción a la lista de reproducción.
+ + **Medio Ambiente**: Bajo condiciones normales de ejecución.
+ + **Artefacto**: Componente de Sala.
+ + **Respuesta**: El comportamiento realizado sin efectos secundarios.
+ + **Medida de respuesta**: El recurso se agrega a la lista de reproducción si ya se está reproduciendo algo, si no se reproduce.
 
 
 
@@ -29,19 +29,19 @@
 
 1. Primer Escenario:
 
- + Fuente de estimulo: Usuarios dentro de una sala.
- + Estimulo: Interacción con el contenido multimedia.
- + Medio Ambiente: Bajo operaciones normales.
- + Artefacto: Reproductor y API.
- + Respuesta: Las interacciones realizadas sobre el contenido multimedia esta en sincronía con los demas usuarios en la sala.
- + Medida de respuesta: Desface menor a 2 segundos.
+ + **Fuente de estimulo**: Usuarios dentro de una sala.
+ + **Estimulo**: Interacción con el contenido multimedia.
+ + **Medio Ambiente**: Bajo operaciones normales.
+ + **Artefacto**: Reproductor y API.
+ + **Respuesta**: Las interacciones realizadas sobre el contenido multimedia esta en sincronía con los demas usuarios en la sala.
+ + **Medida de respuesta**: Desface menor a 2 segundos.
 
 
 2. Segundo Escenario:
 
- + Fuente de estimulo: Usuarios dentro de una sala.
- + Estimulo: Consulta de multimedia a la API.
- + Medio Ambiente: Bajo operaciones normales.
- + Artefacto: MediaMeet API y Youtube API Externa.
- + Respuesta: Se atiende la petición consultando la API Externa.
- + Medida de respuesta: Latencia promedio de 0.5 segundo.
+ + **Fuente de estimulo**: Usuarios dentro de una sala.
+ + **Estimulo**: Consulta de multimedia a la API.
+ + **Medio Ambiente**: Bajo operaciones normales.
+ + **Artefacto**: MediaMeet API y Youtube API Externa.
+ + **Respuesta**: Se atiende la petición consultando la API Externa.
+ + **Medida de respuesta**: Latencia promedio de 0.5 segundo.
