@@ -45,3 +45,14 @@
  + **Artefacto**: MediaMeet API y Youtube API Externa.
  + **Respuesta**: Se atiende la petición consultando la API Externa.
  + **Medida de respuesta**: Latencia promedio de 0.5 segundo.
+
+### Escalabilidad
+
+1. Primer Escenario:
+
+ + **Fuente de estimulo**: Usuarios en múltiples salas
+ + **Estimulo**: Creación de múltiples salas en la aplicación
+ + **Medio Ambiente**: Bajo operaciones de alta demanda.
+ + **Artefacto**: Componente de Preroom y Room
+ + **Respuesta**: Procesar los estímulos y cambiar los componentes de la infraestructura.
+ + **Medida de respuesta**: El consumo de memoria no supera el 80%
