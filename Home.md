@@ -4,6 +4,8 @@
 
 ### USABILIDAD
 
+1. Primer Escenario:
+
  + Fuente de estimulo: El usuario final.
  + Estimulo: Uso del sistema eficientemente.
  + Medio Ambiente: Bajo condiciones normales de ejecución.
@@ -11,6 +13,8 @@
  + Respuesta: Crear satisfactoriamente una sala.
  + Medida de respuesta: Mensaje de confirmación al crear una sala.
 
+
+2. Segundo Escenario:
 
  + Fuente de estimulo: El usuario final
  + Estimulo: Agregar una canción a la lista de reproducción.
@@ -23,6 +27,8 @@
 
 ### RENDIMIENTO
 
+1. Primer Escenario:
+
  + Fuente de estimulo: Usuarios dentro de una sala.
  + Estimulo: Interacción con el contenido multimedia.
  + Medio Ambiente: Bajo operaciones normales.
@@ -30,6 +36,8 @@
  + Respuesta: Las interacciones realizadas sobre el contenido multimedia esta en sincronía con los demas usuarios en la sala.
  + Medida de respuesta: Desface menor a 2 segundos.
 
+
+2. Segundo Escenario:
 
  + Fuente de estimulo: Usuarios dentro de una sala.
  + Estimulo: Consulta de multimedia a la API.
