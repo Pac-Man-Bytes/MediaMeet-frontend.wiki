@@ -6,12 +6,12 @@
 
 1. Primer Escenario:
 
- + Fuente de estimulo: El usuario final.
- + Estimulo: Uso del sistema eficientemente.
- + Medio Ambiente: Bajo condiciones normales de ejecución.
- + Artefacto: Aplicación completa.
- + Respuesta: Crear satisfactoriamente una sala.
- + Medida de respuesta: Mensaje de confirmación al crear una sala.
+ + **Fuente de estimulo**: El usuario final.
+ + **Estimulo**: Uso del sistema eficientemente.
+ + **Medio Ambiente**: Bajo condiciones normales de ejecución.
+ + **Artefacto**: Aplicación completa.
+ + **Respuesta**: Crear satisfactoriamente una sala.
+ + **Medida de respuesta**: Mensaje de confirmación al crear una sala.
 
 
 2. Segundo Escenario:
