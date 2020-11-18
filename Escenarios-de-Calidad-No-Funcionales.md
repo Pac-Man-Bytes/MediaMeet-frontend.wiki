@@ -23,7 +23,14 @@
  + **Respuesta**: El comportamiento realizado sin efectos secundarios.
  + **Medida de respuesta**: El recurso se agrega a la lista de reproducción si ya se está reproduciendo algo, si no se reproduce.
 
+### DISPONIBILIDAD
 
+ + **Fuente de estimulo**: Usuarios dentro de una sala sin conexión a servicios externos.
+ + **Estimulo**: Búsqueda de multimedia.
+ + **Medio Ambiente**: Bajo operaciones de indisponibilidad de proveedores.
+ + **Artefacto**: Room, Api, Múltimedia.
+ + **Respuesta**: Es posible responder a algunas peticiones del usuario las cuáles se encuentren en cache.
+ + **Medida de respuesta**: El porcentaje de respuesta de peticiones es mayor que el 0%
 
 ### RENDIMIENTO
 
