@@ -7,11 +7,11 @@
 1. Primer Escenario:
 
  + **Fuente de estimulo**: El usuario final.
- + **Estimulo**: Uso del sistema eficientemente.
+ + **Estimulo**: Inicio de sesión y creación de sala
  + **Medio Ambiente**: Bajo condiciones normales de ejecución.
- + **Artefacto**: Aplicación completa.
- + **Respuesta**: Crear satisfactoriamente una sala.
- + **Medida de respuesta**: Mensaje de confirmación al crear una sala.
+ + **Artefacto**: Login y Creación de sala.
+ + **Respuesta**: Iniciar sesión y crear sala.
+ + **Medida de respuesta**: Los usuarios nuevos deberían tardar entre 1 y 2 minutos los registrados 45 segundos máximo.
 
 
 2. Segundo Escenario:
@@ -30,7 +30,7 @@
  + **Medio Ambiente**: Bajo operaciones de indisponibilidad de proveedores.
  + **Artefacto**: Room, Api, Múltimedia.
  + **Respuesta**: Es posible responder a algunas peticiones del usuario las cuáles se encuentren en cache.
- + **Medida de respuesta**: El porcentaje de respuesta de peticiones es mayor que el 0%
+ + **Medida de respuesta**: El porcentaje de respuesta de peticiones es mayor que 0%
 
 ### RENDIMIENTO
 
