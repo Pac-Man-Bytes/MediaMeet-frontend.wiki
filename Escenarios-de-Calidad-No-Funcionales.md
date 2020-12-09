@@ -13,6 +13,9 @@
  + **Respuesta**: Iniciar sesión y crear sala.
  + **Medida de respuesta**: Los usuarios nuevos deberían tardar entre 1 y 2 minutos los registrados 45 segundos máximo.
 
+Demostración escenario:
+
+![](https://cdn.discordapp.com/attachments/748398289514397717/786038531457941504/2020-12-08_20.15.02.gif)
 
 2. Segundo Escenario:
 
