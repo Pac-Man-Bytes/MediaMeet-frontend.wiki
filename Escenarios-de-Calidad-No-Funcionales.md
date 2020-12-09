@@ -26,7 +26,7 @@ Demostración escenario:
  + **Respuesta**: El comportamiento realizado de manera exitosa.
  + **Medida de respuesta**: El usuario es capaz de agregar el recurso con solo hacer 1 click y escribir lo deseado.
 
-![](https://discord.com/channels/355504968356331520/748248118214262955/786106202781908992)
+![](https://media.discordapp.net/attachments/748248118214262955/786106202063896596/escenario2.gif?width=1338&height=703)
 
 
 ### DISPONIBILIDAD
