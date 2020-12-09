@@ -26,6 +26,8 @@ Demostración escenario:
  + **Respuesta**: El comportamiento realizado de manera exitosa.
  + **Medida de respuesta**: El usuario es capaz de agregar el recurso con solo hacer 1 click y escribir lo deseado.
 
+![](https://drive.google.com/file/d/13RKYpkhDssFuKb9peTdi7Dmpy8bs5y9h/view?usp=sharing)
+
 ### DISPONIBILIDAD
 
 1. Primer Escenario:
