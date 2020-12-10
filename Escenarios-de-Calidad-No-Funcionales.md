@@ -40,6 +40,8 @@ Demostración escenario:
  + **Respuesta**: Es posible responder a algunas peticiones del usuario las cuáles se encuentren en cache.
  + **Medida de respuesta**: El porcentaje de respuesta de peticiones es mayor que 0%
 
+[Demo escenario](https://www.youtube.com/watch?v=7e9i3r6w32w)
+
 2. Segundo Escenario:
 
  + **Fuente de estimulo**: Usuarios dentro de una sala.
@@ -48,6 +50,8 @@ Demostración escenario:
  + **Artefacto**: MediaMeet Api.
  + **Respuesta**: Es posible responder a la mayoría de peticiones realizadas por el usuario.
  + **Medida de respuesta**: El porcentaje de respuesta de peticiones es mayor que 90%
+
+[Demo escenario](https://www.youtube.com/watch?v=3nJBDdUbRzQ)
 
 ### RENDIMIENTO
 
