@@ -79,7 +79,7 @@ Demostración escenario:
  + **Respuesta**: Se atiende la petición consultando la API Externa.
  + **Medida de respuesta**: Latencia promedio de 0.5 segundo.
 
-![](https://tenor.com/bt1G7.gif)
+![](https://github.com/D4v0r/Datasets/blob/master/escenario6.gif)
 
 
 
