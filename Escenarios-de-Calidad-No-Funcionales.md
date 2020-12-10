@@ -84,7 +84,18 @@ Demostración escenario:
  + **Ambiente**: Bajo operaciones de alta demanda.
  + **Artefacto**: Componente de Preroom y Room
  + **Respuesta**: Procesar los estímulos y cambiar los componentes de la infraestructura.
- + **Medida de respuesta**: El consumo de memoria no supera el 80%
+ + **Medida de respuesta**: La cantidad de usuarios concurrentes solicitando videos es mayor a 10.000
+
+[<img src="https://cdn.discordapp.com/attachments/748398289514397717/786437251911254046/Screen_Shot_2020-12-09_at_10.40.49_PM.png" width="500"/>](https://cdn.discordapp.com/attachments/748398289514397717/786437251911254046/Screen_Shot_2020-12-09_at_10.40.49_PM.png)
+
+
+![](https://cdn.discordapp.com/attachments/748398289514397717/786437051104362516/Screen_Shot_2020-12-09_at_10.37.47_PM.png)
+
+![](https://cdn.discordapp.com/attachments/748398289514397717/786437118191730728/Screen_Shot_2020-12-09_at_10.37.18_PM.png)
+
+![](https://cdn.discordapp.com/attachments/748398289514397717/786437013163212800/total_requests_per_second_1607565079.png)
+
+![](https://cdn.discordapp.com/attachments/748398289514397717/786437028538613770/number_of_users_1607565079.png)
 
 2. Segundo Escenario:
 
@@ -94,3 +105,7 @@ Demostración escenario:
  + **Artefacto**: Instancia EC2 donde esta alojado el backend de la aplicación. 
  + **Respuesta**: Utilización eficiente de la capacidad de procesamiento
  + **Medida de respuesta**: Mantener el uso de CPU por debajo del 70%. 
+
+![](https://cdn.discordapp.com/attachments/748398289514397717/786434353886134302/Screen_Shot_2020-12-09_at_10.28.24_PM.png)
+
+[<img src="https://cdn.discordapp.com/attachments/748398289514397717/786438423229235210/Screen_Shot_2020-12-09_at_10.45.24_PM.png" width="500"/>](https://cdn.discordapp.com/attachments/748398289514397717/786438423229235210/Screen_Shot_2020-12-09_at_10.45.24_PM.png)
