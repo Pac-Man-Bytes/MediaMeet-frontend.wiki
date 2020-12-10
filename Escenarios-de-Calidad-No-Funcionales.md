@@ -79,6 +79,10 @@ Demostración escenario:
  + **Respuesta**: Se atiende la petición consultando la API Externa.
  + **Medida de respuesta**: Latencia promedio de 0.5 segundo.
 
+![](https://tenor.com/bt1G7.gif)
+
+
+
 ### Escalabilidad
 
 1. Primer Escenario:
