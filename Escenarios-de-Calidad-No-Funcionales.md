@@ -60,7 +60,7 @@ Demostración escenario:
  + **Respuesta**: Las interacciones realizadas sobre el contenido multimedia esta en sincronía con los demas usuarios en la sala.
  + **Medida de respuesta**: Desface menor a 2 segundos.
 
-![](blob:https://giphy.com/c952e71b-22fb-4922-9fa3-78d7d7392d2d)
+![](https://media.giphy.com/media/qNYYn8PX7SJYoTg9QQ/giphy.gif)
 
 
 
